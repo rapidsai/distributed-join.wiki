@@ -18,7 +18,7 @@ or compile from source by following [these instructions](https://github.com/rapi
 
 **Step 3: Install UCX through conda**
 ```bash
-conda install -c rapidsai ucx
+conda install -c rapidsai -c nvidia -c conda-forge -c defaults ucx ucx-proc=*=gpu
 ```
 
 **Step 4: Setup the environment variables**
@@ -45,3 +45,7 @@ make -j
 ```
 
 ## Run the code
+
+```bash
+UCX_MEMTYPE_CACHE=n UCX_TLS=sm,cuda_copy,cuda_ipc mpirun -n 4 --cpus-per-rank 2 benchmark/distributed_join
+```
