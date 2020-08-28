@@ -24,7 +24,6 @@ conda install -c rapidsai -c nvidia -c conda-forge -c defaults ucx ucx-proc=*=gp
 **Step 4: Setup the environment variables**
 
 - Set `CUDA_HOME` to the installation location of the CUDA toolkit.
-- Set `CUB_HOME` to the installation location of [CUB](https://nvlabs.github.io/cub/index.html). If you are using CUDA 11, set `CUB_HOME` to `$CUDA_HOME`.
 - Set `CUDF_HOME` to `<conda install path>/envs/join`.
 - Set `UCX_HOME` to `$CUDF_HOME`.
 - Set `MPI_HOME` to the installation location of MPI.
