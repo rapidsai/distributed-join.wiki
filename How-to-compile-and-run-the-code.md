@@ -18,7 +18,7 @@ or compile from source by following [these instructions](https://github.com/rapi
 
 **Step 3: Install UCX through conda**
 ```bash
-conda install -c rapidsai -c nvidia -c conda-forge -c defaults ucx ucx-proc=*=gpu
+conda install -c rapidsai -c nvidia -c conda-forge -c defaults ucx ucx-proc=*=gpu nccl
 ```
 
 **Step 4: Setup the environment variables**
