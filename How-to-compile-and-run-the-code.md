@@ -16,7 +16,7 @@ conda install -c rapidsai -c nvidia -c numba -c conda-forge cudf=0.15 python=3.7
 ```
 or compile from source by following [these instructions](https://github.com/rapidsai/cudf/blob/branch-0.15/CONTRIBUTING.md#script-to-build-cudf-from-source).
 
-**Step 3: Install UCX through conda**
+**Step 3: Install UCX and NCCL through conda**
 ```bash
 conda install -c rapidsai -c nvidia -c conda-forge -c defaults ucx ucx-proc=*=gpu nccl
 ```
@@ -26,6 +26,7 @@ conda install -c rapidsai -c nvidia -c conda-forge -c defaults ucx ucx-proc=*=gp
 - Set `CUDA_HOME` to the installation location of the CUDA toolkit.
 - Set `CUDF_HOME` to `<conda install path>/envs/join`.
 - Set `UCX_HOME` to `$CUDF_HOME`.
+- Set `NCCL_HOME` to `$CUDF_HOME`.
 - Set `MPI_HOME` to the installation location of MPI.
 - Append `$CUDF_HOME/lib` to `$LD_LIBRARY_PATH`.
 
