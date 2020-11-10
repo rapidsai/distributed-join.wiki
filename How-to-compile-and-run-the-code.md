@@ -12,9 +12,9 @@ We have two options for installing cuDF.
 
 Either installing directly through conda,
 ```bash
-conda install -c rapidsai -c nvidia -c numba -c conda-forge cudf=0.15 python=3.7 cudatoolkit=<your CUDA version>
+conda install -c rapidsai-nightly -c nvidia -c conda-forge -c defaults cudf=0.17 python=3.8 cudatoolkit=<your CUDA version>
 ```
-or compile from source by following [these instructions](https://github.com/rapidsai/cudf/blob/branch-0.15/CONTRIBUTING.md#script-to-build-cudf-from-source).
+or compile from source by following [these instructions](https://github.com/rapidsai/cudf/blob/branch-0.17/CONTRIBUTING.md#script-to-build-cudf-from-source).
 
 **Step 3: Install UCX and NCCL through conda**
 ```bash
