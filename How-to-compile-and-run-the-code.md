@@ -24,7 +24,7 @@ conda install -c rapidsai-nightly -c nvidia -c conda-forge -c defaults ucx ucx-p
 **Step 4: Setup the environment variables**
 
 ```
-export CUDA_HOME=`which nvcc/../..`
+export CUDA_HOME=`$(which nvcc)/../..`
 export CUDF_HOME=$CONDA_PREFIX
 export UCX_HOME=$CUDF_HOME
 export NCCL_HOME=$CUDF_HOME
