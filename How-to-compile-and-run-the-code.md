@@ -23,12 +23,14 @@ conda install -c rapidsai-nightly -c nvidia -c conda-forge -c defaults ucx ucx-p
 
 **Step 4: Setup the environment variables**
 
-- Set `CUDA_HOME` to the installation location of the CUDA toolkit.
-- Set `CUDF_HOME` to `<conda install path>/envs/join`.
-- Set `UCX_HOME` to `$CUDF_HOME`.
-- Set `NCCL_HOME` to `$CUDF_HOME`.
-- Set `MPI_HOME` to the installation location of MPI.
-- Append `$CUDF_HOME/lib` to `$LD_LIBRARY_PATH`.
+```
+export CUDA_HOME=<installation location of the CUDA toolkit>
+export CUDF_HOME=$CONDA_PREFIX
+export UCX_HOME=$CUDF_HOME
+export NCCL_HOME=$CUDF_HOME
+export MPI_HOME=<installation location of MPI>
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$CUDF_HOME/lib
+```
 
 **Step 5: Compile the distributed join code**
 
