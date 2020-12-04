@@ -28,7 +28,7 @@ export CUDA_HOME=$(dirname $(dirname $(which nvcc)))
 export CUDF_HOME=$CONDA_PREFIX
 export UCX_HOME=$CUDF_HOME
 export NCCL_HOME=$CUDF_HOME
-export MPI_HOME=<installation location of MPI>
+export MPI_HOME=$(dirname $(dirname $(which mpirun))
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$CUDF_HOME/lib
 ```
 
