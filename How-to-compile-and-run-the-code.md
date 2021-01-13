@@ -21,7 +21,7 @@ or compile from source by following [these instructions](https://github.com/rapi
 conda install -c rapidsai-nightly -c nvidia -c conda-forge -c defaults ucx ucx-proc=*=gpu nccl
 ```
 
-**Step 4: Install nvcomp
+**Step 4: Install nvcomp**
 
 Clone the nvcomp repo and build nvcomp
 ```bash
