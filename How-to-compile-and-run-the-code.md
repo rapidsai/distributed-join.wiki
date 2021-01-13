@@ -21,7 +21,16 @@ or compile from source by following [these instructions](https://github.com/rapi
 conda install -c rapidsai-nightly -c nvidia -c conda-forge -c defaults ucx ucx-proc=*=gpu nccl
 ```
 
-**Step 4: Setup the environment variables**
+**Step 4: Install nvcomp
+
+Clone the nvcomp repo and build nvcomp
+```bash
+git clone https://github.com/NVIDIA/nvcomp && cd nvcomp
+mkdir -p build && cd build && cmake ..
+make -j
+```
+
+**Step 5: Setup the environment variables**
 
 ```
 export CUDA_HOME=$(dirname $(dirname $(which nvcc)))
@@ -29,10 +38,11 @@ export CUDF_HOME=$CONDA_PREFIX
 export UCX_HOME=$CUDF_HOME
 export NCCL_HOME=$CUDF_HOME
 export MPI_HOME=$(dirname $(dirname $(which mpirun)))
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$CUDF_HOME/lib
+export NVCOMP_HOME=<nvcomp build directory in step 4>
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$CUDF_HOME/lib:$NVCOMP_HOME/lib
 ```
 
-**Step 5: Compile the distributed join code**
+**Step 6: Compile the distributed join code**
 
 Get the code through
 ```bash
