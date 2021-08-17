@@ -18,7 +18,7 @@ or compile from source by following [these instructions](https://github.com/rapi
 
 **Step 3: Install UCX and NCCL through conda**
 ```bash
-conda install -y -c rapidsai -c nvidia -c conda-forge ucx ucx-proc=*=gpu nccl
+conda install -c rapidsai -c nvidia -c conda-forge ucx ucx-proc=*=gpu nccl
 ```
 
 **Step 4: Install nvcomp**
